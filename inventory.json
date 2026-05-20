@@ -1,0 +1,17 @@
+{
+  "components": {
+    "85": {
+      "name": "Kit RC",
+      "category": "IC",
+      "qty": 12,
+      "unit": "31",
+      "min_stock": 5,
+      "unit_cost": 250.0,
+      "supplier": "Jack",
+      "location": "\u2014",
+      "notes": "",
+      "added_on": "2026-05-20"
+    }
+  },
+  "boms": {}
+}
